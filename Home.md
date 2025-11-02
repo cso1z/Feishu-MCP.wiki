@@ -23,7 +23,7 @@
 ### 📖 使用文档
 
 - [快速开始](https://github.com/cso1z/Feishu-MCP#%EF%B8%8F-快速开始) - 安装配置、基本使用
-- [飞书配置指南](https://github.com/cso1z/Feishu-MCP/blob/main/FEISHU_CONFIG.md) - 飞书应用配置详细步骤
+- [飞书配置指南](飞书配置指南) - 飞书应用配置详细步骤
 - [工具功能说明](https://github.com/cso1z/Feishu-MCP#%EF%B8%8F-工具功能详情) - 所有工具的功能说明
 
 ## 🎯 快速导航
