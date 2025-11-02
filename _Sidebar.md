@@ -1,1 +1,1 @@
-[text](Home.md)
+[text](Home)
